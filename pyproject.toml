@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plan-waves"
+version = "0.1.0"
+description = "Find ready tasks and dependency blockers in an agent plan"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+plan-waves = "plan_waves:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["plan_waves"]

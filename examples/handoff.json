@@ -1,0 +1,10 @@
+{
+  "tasks": {
+    "inventory": [],
+    "draft-summary": ["inventory"],
+    "validate-results": ["inventory"],
+    "review": ["draft-summary", "validate-results"],
+    "publish": ["review"],
+    "refresh-fixtures": []
+  }
+}
